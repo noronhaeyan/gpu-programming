@@ -35,8 +35,8 @@ void transpose_cpu(int rows, int cols, const std::vector<float>& x, std::vector<
 // ---- Driver ----------------------------------------------------------------
 
 int main(int argc, char** argv) {
-  const int rows = (argc > 1) ? std::atoi(argv[1]) : (1 << 14);
-  const int cols = (argc > 2) ? std::atoi(argv[2]) : rows;
+  const int rows = (argc > 1) ? std::atoi(argv[1]) : (1 << 13);
+  const int cols = (argc > 2) ? std::atoi(argv[2]) : (1 << 14);
 
   DeviceInfo dev = get_device_info();
   print_device_info(dev);
