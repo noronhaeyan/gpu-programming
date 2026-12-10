@@ -11,3 +11,4 @@ startup/specs
 
 #misc files
 *.tar.gz
+.DS_Store
